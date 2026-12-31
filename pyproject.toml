@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llama-model-router"
+version = "0.1.0"
+description = "Route tasks to the right local Ollama model with fallback, logging and an OpenAI-compatible proxy"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["ollama","llama","router","llm","openai-compatible","cli"]
+dependencies = []
+
+[project.scripts]
+llama-router = "llama_model_router.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
